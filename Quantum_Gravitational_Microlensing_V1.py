@@ -59,9 +59,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_2994.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_plus_1750.csv"),
+    Path("/data/loto7_4744_k103.csv"),
+    Path("/data/loto7_4744_k103_loto_2994.csv"),
+    Path("/data/loto7_4744_k103_loto_plus_1750.csv"),
 )
 
 
@@ -2935,17 +2935,17 @@ Quantum Duration Memory | Exact Optical MAP
 loto7_4744_k103.csv
 VALIDACIJA | NLL 16.55002794
 TEST       | NLL 16.54941177
-NEXT       | 11 17 18 24 29 31 32
+NEXT       | 11 x 18 y 29 z 32
 
 loto7_4744_k103_loto_2994.csv
 VALIDACIJA | NLL 16.55391468
 TEST       | NLL 16.55450009
-NEXT       | 04 07 12 24 28 29 30
+NEXT       | 04 x 12 y 28 z 30
 
 loto7_4744_k103_loto_plus_1750.csv
 VALIDACIJA | NLL 16.54857934
 TEST       | NLL 16.55792316
-NEXT       | 10 13 17 20 26 37 39
+NEXT       | 10 x 17 y 26 z 39
 
 ==================================================================
 """
